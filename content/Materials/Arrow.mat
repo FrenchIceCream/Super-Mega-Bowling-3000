@@ -1,0 +1,12 @@
+ID: e6049e69-f9b3-43a6-8f17-01ac3d3822a4
+Path: Materials/Arrow.mat
+ShaderPath: ""
+AlbedoPath: Textures/arrow_texture.png
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""

@@ -1,0 +1,12 @@
+ID: c734796f-ef9e-4710-925a-640c077183ad
+Path: Materials/Title.mat
+ShaderPath: ""
+AlbedoPath: Textures/bf_title.png
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""

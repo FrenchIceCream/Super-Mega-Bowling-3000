@@ -1,0 +1,12 @@
+ID: 3b786419-2f48-4327-95cd-1035ae3d10e0
+Path: Materials/Floor.mat
+ShaderPath: ""
+AlbedoPath: Textures/bf_wood_floor.jpg
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""

@@ -1,0 +1,12 @@
+ID: 9969b542-b4f4-4aa3-a340-7d186e86660e
+Path: Materials/LaneCap.mat
+ShaderPath: ""
+AlbedoPath: Textures/bf_laneCap.png
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""

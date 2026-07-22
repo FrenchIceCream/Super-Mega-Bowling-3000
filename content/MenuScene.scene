@@ -1,0 +1,803 @@
+SceneName: MenuScene.scene
+SceneID: 62b4efb0-0caf-4a59-9c91-cd8f7ba9867c
+Entities:
+  - Name: Ball
+    EntityID: 581b21d1-3d09-4876-a356-50fb8d81c71c
+    TagComponent:
+      Tag: Ball
+    TransformComponent:
+      Translation:
+        x: 2
+        y: 0.5
+        z: 0.9
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9999321
+        z: 0.9999321
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_menu_Ball.fbx
+      Material: Materials/Ball.mat
+  - Name: Lane
+    EntityID: 3aec3f3c-6fbb-44f5-bf6a-9d325fce3007
+    TagComponent:
+      Tag: Lane
+    TransformComponent:
+      Translation:
+        x: -1.8634591
+        y: -7.1950235
+        z: -3.2
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9997684
+        z: 0.9997684
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_menu_Lane.fbx
+      Material: Materials/Lane.mat
+  - Name: EndLane
+    EntityID: f99e248a-65d1-4e32-8bba-1c084a290f29
+    TagComponent:
+      Tag: EndLane
+    TransformComponent:
+      Translation:
+        x: -5.7280807
+        y: 0.51876265
+        z: -0.79
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9917127
+        z: 0.9917127
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_menu_EndLane.fbx
+      Material: Materials/LaneCap.mat
+  - Name: Title
+    EntityID: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+    TagComponent:
+      Tag: Title
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        - 46713e61-5e71-43a9-a81c-4f446f2f0fec
+        - aebf9498-b828-434b-b427-c2ee592f796c
+        - 2c6dc24d-dc0a-41d4-a197-3631c57dad0e
+        - e7dbaa81-cef1-4bde-b72e-287ad4227fdf
+        - 33eb46bd-eb5d-4da2-bced-564744a23144
+        - 339bbf19-3c8d-4d84-8613-16fd361ab54d
+        - f7808635-2544-4e41-8e66-e70ecfafe9b2
+        - 679fdee8-4bdc-4b42-a900-56b0b9984de1
+        - 5d47a0d2-918d-4438-bd9f-c495c6d28d4e
+        - 6493bb7c-677c-4880-b6a1-bdc403461cc8
+        - b0b03855-d2f0-404d-80f3-f7a635321bf5
+        - 8d53a576-61b4-4723-99a4-68582acb242f
+        - 05842252-3030-45b5-a200-24f71ceadf59
+        - 135ff8cb-1fa5-44b2-acef-e052243e7e6c
+        - 601996b4-7351-4df8-bf0b-9793bf49ce64
+        - 4bafa897-b673-4e92-b220-4a565b67451e
+        - ce2aca99-4c37-40a4-875c-61112dfe086f
+        - c48fe0e6-4959-40af-b248-1c423a3dfd88
+        - d190ca4f-1b18-4d9a-94fd-54fba5079b82
+        - 456fd126-ea42-45d7-924b-d128486dfa6f
+  - Name: Floor
+    EntityID: 7b6350e1-4f02-4040-8a77-857e37ce2fa2
+    TagComponent:
+      Tag: Floor
+    TransformComponent:
+      Translation:
+        x: -2.0654626
+        y: -6.122944
+        z: -2.98
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 2
+        y: 1.9901501
+        z: 1.9901501
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_menu_Floor.fbx
+      Material: Materials/Floor.mat
+  - Name: Camera
+    EntityID: 129aecac-b81f-40d6-86d4-09e7cd51af0c
+    TagComponent:
+      Tag: Camera
+    TransformComponent:
+      Translation:
+        x: 6
+        y: 1.7
+        z: 0.2
+      Rotation:
+        x: 0.1396263
+        y: -1.5707964
+        z: -7.523801e-09
+      Scale:
+        x: 0.999873
+        y: 0.9999908
+        z: 0.99999803
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/UpAndDown.lua
+          ShouldTriggerStart: true
+    CameraComponent:
+      Priority: 0
+      CameraSettings:
+        FOV: 21
+        NearZ: 0.1
+        FarZ: 1000
+  - Name: MenuManager
+    EntityID: f73e6094-92fa-4366-9058-1bdab493addd
+    TagComponent:
+      Tag: MenuManager
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Menu.lua
+          ShouldTriggerStart: true
+  - Name: S
+    EntityID: 46713e61-5e71-43a9-a81c-4f446f2f0fec
+    TagComponent:
+      Tag: S
+    TransformComponent:
+      Translation:
+        x: 0.509
+        y: 1.523
+        z: -1.102
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9995586
+        z: 0.9995586
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/s.fbx
+      Material: Materials/Title.mat
+  - Name: U
+    EntityID: aebf9498-b828-434b-b427-c2ee592f796c
+    TagComponent:
+      Tag: U
+    TransformComponent:
+      Translation:
+        x: 0.42
+        y: 1.427
+        z: -0.907
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998089
+        z: 0.9998089
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/u.fbx
+      Material: Materials/Title.mat
+  - Name: P
+    EntityID: 2c6dc24d-dc0a-41d4-a197-3631c57dad0e
+    TagComponent:
+      Tag: P
+    TransformComponent:
+      Translation:
+        x: 0.257
+        y: 1.542
+        z: -0.634
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998619
+        z: 0.9998619
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/p.fbx
+      Material: Materials/Title.mat
+  - Name: E
+    EntityID: 33eb46bd-eb5d-4da2-bced-564744a23144
+    TagComponent:
+      Tag: E
+    TransformComponent:
+      Translation:
+        x: 0.197
+        y: 1.479
+        z: -0.479
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99975926
+        z: 0.99975926
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/e.fbx
+      Material: Materials/Title.mat
+  - Name: R
+    EntityID: e7dbaa81-cef1-4bde-b72e-287ad4227fdf
+    TagComponent:
+      Tag: R
+    TransformComponent:
+      Translation:
+        x: 0.12
+        y: 1.479
+        z: -0.274
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99940574
+        z: 0.99940574
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/r.fbx
+      Material: Materials/Title.mat
+  - Name: M
+    EntityID: 339bbf19-3c8d-4d84-8613-16fd361ab54d
+    TagComponent:
+      Tag: M
+    TransformComponent:
+      Translation:
+        x: -0.087
+        y: 1.485
+        z: 0.043
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998791
+        z: 0.9998791
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/m.fbx
+      Material: Materials/Title.mat
+  - Name: E2
+    EntityID: f7808635-2544-4e41-8e66-e70ecfafe9b2
+    TagComponent:
+      Tag: E2
+    TransformComponent:
+      Translation:
+        x: -0.211
+        y: 1.481
+        z: 0.289
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998754
+        z: 0.9998754
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/e2.fbx
+      Material: Materials/Title.mat
+  - Name: G
+    EntityID: 679fdee8-4bdc-4b42-a900-56b0b9984de1
+    TagComponent:
+      Tag: G
+    TransformComponent:
+      Translation:
+        x: -0.317
+        y: 1.488
+        z: 0.492
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99875873
+        z: 0.99875873
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/g.fbx
+      Material: Materials/Title.mat
+  - Name: A
+    EntityID: 5d47a0d2-918d-4438-bd9f-c495c6d28d4e
+    TagComponent:
+      Tag: A
+    TransformComponent:
+      Translation:
+        x: -0.435
+        y: 1.466
+        z: 0.732
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998772
+        z: 0.9998772
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/a.fbx
+      Material: Materials/Title.mat
+  - Name: B
+    EntityID: b0b03855-d2f0-404d-80f3-f7a635321bf5
+    TagComponent:
+      Tag: B
+    TransformComponent:
+      Translation:
+        x: 0.646
+        y: 1.131
+        z: -1.233
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99987495
+        z: 0.99987495
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/b.fbx
+      Material: Materials/Title.mat
+  - Name: O
+    EntityID: 6493bb7c-677c-4880-b6a1-bdc403461cc8
+    TagComponent:
+      Tag: O
+    TransformComponent:
+      Translation:
+        x: 0.534
+        y: 1.131
+        z: -1.016
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9999075
+        z: 0.9999075
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/o.fbx
+      Material: Materials/Title.mat
+  - Name: L
+    EntityID: 05842252-3030-45b5-a200-24f71ceadf59
+    TagComponent:
+      Tag: L
+    TransformComponent:
+      Translation:
+        x: 0.235
+        y: 1.061
+        z: -0.427
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99990976
+        z: 0.99990976
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/l.fbx
+      Material: Materials/Title.mat
+  - Name: W
+    EntityID: 8d53a576-61b4-4723-99a4-68582acb242f
+    TagComponent:
+      Tag: W
+    TransformComponent:
+      Translation:
+        x: 0.363
+        y: 1.116
+        z: -0.692
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99986815
+        z: 0.99986815
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/w.fbx
+      Material: Materials/Title.mat
+  - Name: G
+    EntityID: 4bafa897-b673-4e92-b220-4a565b67451e
+    TagComponent:
+      Tag: G
+    TransformComponent:
+      Translation:
+        x: -0.077
+        y: 1.106
+        z: 0.165
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99988633
+        z: 0.99988633
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/g2.fbx
+      Material: Materials/Title.mat
+  - Name: 01
+    EntityID: ce2aca99-4c37-40a4-875c-61112dfe086f
+    TagComponent:
+      Tag: 01
+    TransformComponent:
+      Translation:
+        x: -0.333
+        y: 1.107
+        z: 0.658
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99947554
+        z: 0.99947554
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/01.fbx
+      Material: Materials/Title.mat
+  - Name: 3
+    EntityID: 456fd126-ea42-45d7-924b-d128486dfa6f
+    TagComponent:
+      Tag: 3
+    TransformComponent:
+      Translation:
+        x: -0.243
+        y: 1.11
+        z: 0.484
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9993727
+        z: 0.9993727
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/3.fbx
+      Material: Materials/Title.mat
+  - Name: N
+    EntityID: 601996b4-7351-4df8-bf0b-9793bf49ce64
+    TagComponent:
+      Tag: N
+    TransformComponent:
+      Translation:
+        x: 0.065
+        y: 1.099
+        z: -0.109
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998315
+        z: 0.9998315
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/n.fbx
+      Material: Materials/Title.mat
+  - Name: I
+    EntityID: 135ff8cb-1fa5-44b2-acef-e052243e7e6c
+    TagComponent:
+      Tag: I
+    TransformComponent:
+      Translation:
+        x: 0.16
+        y: 1.099
+        z: -0.292
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9998782
+        z: 0.9998782
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/i.fbx
+      Material: Materials/Title.mat
+  - Name: 02
+    EntityID: d190ca4f-1b18-4d9a-94fd-54fba5079b82
+    TagComponent:
+      Tag: 02
+    TransformComponent:
+      Translation:
+        x: -0.425
+        y: 1.107
+        z: 0.835
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9992035
+        z: 0.9992035
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/01.fbx
+      Material: Materials/Title.mat
+  - Name: 03
+    EntityID: c48fe0e6-4959-40af-b248-1c423a3dfd88
+    TagComponent:
+      Tag: 03
+    TransformComponent:
+      Translation:
+        x: -0.517
+        y: 1.107
+        z: 1.013
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.9993155
+        z: 0.9993155
+    RelationshipComponent:
+      Parent: 062622f8-145d-4cfe-bcf6-2346ab4bcbd7
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Title.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/Title/01.fbx
+      Material: Materials/Title.mat

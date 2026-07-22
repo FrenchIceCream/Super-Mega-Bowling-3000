@@ -1,0 +1,10 @@
+lib/
+libs/
+config/
+editor/
+engine/
+plugins/
+*.dll
+*.exe
+*.lib
+*.log

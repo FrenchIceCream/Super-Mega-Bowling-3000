@@ -1,0 +1,12 @@
+ID: 4ee5c1d9-5377-4f3b-8ec9-d405a0321d44
+Path: Materials/Pin.mat
+ShaderPath: ""
+AlbedoPath: Textures/bf_pin.png
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""

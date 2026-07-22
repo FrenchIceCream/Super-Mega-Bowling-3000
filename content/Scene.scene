@@ -1,0 +1,2175 @@
+SceneName: Scene.scene
+SceneID: 2c897ebb-cb94-4c0f-ab43-053fcc710256
+Entities:
+  - Name: PlayerEntity
+    EntityID: 0ef19ab6-26d2-47d1-b2f0-597ae38ab7e6
+    TagComponent:
+      Tag: PlayerEntity
+    TransformComponent:
+      Translation:
+        x: -0.1
+        y: 0.1
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999982
+        y: 0.9999849
+        z: 0.9999835
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingBall.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingBall.fbx
+      Material: Materials/Ball.mat
+    PhysicsComponent:
+      ParentID: 0ef19ab6-26d2-47d1-b2f0-597ae38ab7e6
+      ShapeType: 0
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 1
+      GravityFactor: 1
+      IsTrigger: false
+      Constraints: 63
+      TransformComponent:
+        Translation:
+          x: -0.1
+          y: 0.1
+          z: 0
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999982
+          y: 0.9999849
+          z: 0.9999835
+      ShapeSettings:
+        Radius: 0.11
+  - Name: Pin1
+    EntityID: be18acd9-ef79-4674-ad1b-4b9d73597025
+    TagComponent:
+      Tag: Pin1
+    TransformComponent:
+      Translation:
+        x: -18.365
+        y: 0.115
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999895
+        z: 0.9999897
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: be18acd9-ef79-4674-ad1b-4b9d73597025
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.365
+          y: 0.115
+          z: 0
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.9999895
+          z: 0.9999897
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Lane
+    EntityID: 76308b32-9187-4a58-b234-8d027167b6ae
+    TagComponent:
+      Tag: Lane
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.9999465
+        z: 0.9999457
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+    PhysicsComponent:
+      ParentID: 76308b32-9187-4a58-b234-8d027167b6ae
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 4
+      MotionType: 0
+      GravityFactor: 0
+      IsTrigger: false
+      Constraints: 63
+      TransformComponent:
+        Translation:
+          x: -9.58
+          y: -0.025
+          z: 0
+        Rotation:
+          x: 1.5707958
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999992
+          y: 0.9999465
+          z: 0.9999457
+      ShapeSettings:
+        HalfExtent:
+          X: 9.58
+          Y: 0.52
+          Z: 0.02
+  - Name: LaneTriggerRight
+    EntityID: 62cf6a7c-a7c8-45d8-a41a-626b867a2411
+    TagComponent:
+      Tag: LaneTriggerRight
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.99999255
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/LaneTrigger.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+    PhysicsComponent:
+      ParentID: 62cf6a7c-a7c8-45d8-a41a-626b867a2411
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 4
+      MotionType: 0
+      GravityFactor: 0
+      IsTrigger: true
+      Constraints: 63
+      TransformComponent:
+        Translation:
+          x: -9.58
+          y: -0.17
+          z: 0.65
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.9999928
+          z: 0.99999255
+      ShapeSettings:
+        HalfExtent:
+          X: 9.58
+          Y: 0.12
+          Z: 0.15
+  - Name: Camera
+    EntityID: 1fe5bf78-ad97-4d92-b21a-8583a4a8b67b
+    TagComponent:
+      Tag: Camera
+    TransformComponent:
+      Translation:
+        x: 3.4
+        y: 2.05
+        z: 0
+      Rotation:
+        x: 0.29670584
+        y: -1.5707961
+        z: -1.5582021e-08
+      Scale:
+        x: 0.9999986
+        y: 0.9999989
+        z: 0.9999977
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    CameraComponent:
+      Priority: 0
+      CameraSettings:
+        FOV: 27
+        NearZ: 0.1
+        FarZ: 1000
+  - Name: Arrow
+    EntityID: 23c9a908-c7a3-481c-b082-991d829c850b
+    TagComponent:
+      Tag: Arrow
+    TransformComponent:
+      Translation:
+        x: 0
+        y: -0.02
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99998593
+        z: 0.9999861
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Arrow.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_arrow.fbx
+      Material: Materials/Arrow.mat
+  - Name: LaneTriggerLeft
+    EntityID: ac3ead5c-dc30-42df-b2fc-8f425d3d81dc
+    TagComponent:
+      Tag: LaneTriggerLeft
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/LaneTrigger.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+    PhysicsComponent:
+      ParentID: ac3ead5c-dc30-42df-b2fc-8f425d3d81dc
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 4
+      MotionType: 0
+      GravityFactor: 0
+      IsTrigger: true
+      Constraints: 63
+      TransformComponent:
+        Translation:
+          x: -9.58
+          y: -0.17
+          z: -0.65
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.9999944
+          z: 0.99999434
+      ShapeSettings:
+        HalfExtent:
+          X: 9.58
+          Y: 0.12
+          Z: 0.15
+  - Name: EndLaneTrigger
+    EntityID: 9fb73a2f-e5d6-465e-8f64-8542eba92190
+    TagComponent:
+      Tag: EndLaneTrigger
+    TransformComponent:
+      Translation:
+        x: -19.3
+        y: 0
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99998516
+        z: 0.99998516
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/EndLaneTrigger.lua
+          ShouldTriggerStart: true
+    PhysicsComponent:
+      ParentID: 9fb73a2f-e5d6-465e-8f64-8542eba92190
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 4
+      MotionType: 0
+      GravityFactor: 0
+      IsTrigger: true
+      Constraints: 63
+      TransformComponent:
+        Translation:
+          x: -19.3
+          y: 0
+          z: 0
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 1
+          y: 0.99998516
+          z: 0.99998516
+      ShapeSettings:
+        HalfExtent:
+          X: 0.08
+          Y: 0.5
+          Z: 0.8
+  - Name: Pin2
+    EntityID: b4800308-fea3-489c-8ecd-6af2e5c1353f
+    TagComponent:
+      Tag: Pin2
+    TransformComponent:
+      Translation:
+        x: -18.515
+        y: 0.115
+        z: 0.075
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99999475
+        z: 0.99999475
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: b4800308-fea3-489c-8ecd-6af2e5c1353f
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.515
+          y: 0.115
+          z: 0.075
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.99999475
+          z: 0.99999475
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin3
+    EntityID: fcfe4bf5-0dbd-41f3-8135-ca329b953bc9
+    TagComponent:
+      Tag: Pin3
+    TransformComponent:
+      Translation:
+        x: -18.515
+        y: 0.115
+        z: -0.075
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999998
+        y: 0.99999577
+        z: 0.9999956
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: fcfe4bf5-0dbd-41f3-8135-ca329b953bc9
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.515
+          y: 0.115
+          z: -0.075
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999998
+          y: 0.99999577
+          z: 0.9999956
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin4
+    EntityID: 44b28914-afa6-470c-9568-59836e61f18f
+    TagComponent:
+      Tag: Pin4
+    TransformComponent:
+      Translation:
+        x: -18.665
+        y: 0.115
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999998
+        y: 0.99999756
+        z: 0.99999726
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 44b28914-afa6-470c-9568-59836e61f18f
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.665
+          y: 0.115
+          z: 0
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999998
+          y: 0.99999756
+          z: 0.99999726
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin5
+    EntityID: 826bfec3-5622-4de4-b153-0afe5bb4409e
+    TagComponent:
+      Tag: Pin5
+    TransformComponent:
+      Translation:
+        x: -18.665
+        y: 0.115
+        z: 0.15
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999998
+        y: 0.9999949
+        z: 0.9999947
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 826bfec3-5622-4de4-b153-0afe5bb4409e
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.665
+          y: 0.115
+          z: 0.15
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999998
+          y: 0.9999949
+          z: 0.9999947
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin6
+    EntityID: 1b9cd0d3-a779-4351-9416-5d005facba5d
+    TagComponent:
+      Tag: Pin6
+    TransformComponent:
+      Translation:
+        x: -18.665
+        y: 0.115
+        z: -0.15
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99999064
+        z: 0.9999906
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 1b9cd0d3-a779-4351-9416-5d005facba5d
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.665
+          y: 0.115
+          z: -0.15
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.99999064
+          z: 0.9999906
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin7
+    EntityID: 334160c6-d05d-4218-be9b-e464cedddb19
+    TagComponent:
+      Tag: Pin7
+    TransformComponent:
+      Translation:
+        x: -18.815
+        y: 0.115
+        z: -0.075
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.9999927
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 334160c6-d05d-4218-be9b-e464cedddb19
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.815
+          y: 0.115
+          z: -0.075
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.9999928
+          z: 0.9999927
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin8
+    EntityID: 5e70f7fe-a7aa-49af-9869-1a282468d165
+    TagComponent:
+      Tag: Pin8
+    TransformComponent:
+      Translation:
+        x: -18.815
+        y: 0.115
+        z: 0.075
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999998
+        y: 0.9999969
+        z: 0.9999967
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 5e70f7fe-a7aa-49af-9869-1a282468d165
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.815
+          y: 0.115
+          z: 0.075
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999998
+          y: 0.9999969
+          z: 0.9999967
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin9
+    EntityID: 24cc1692-51c1-445c-a797-ecff854d8d27
+    TagComponent:
+      Tag: Pin9
+    TransformComponent:
+      Translation:
+        x: -18.815
+        y: 0.115
+        z: -0.225
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999998
+        y: 0.9999953
+        z: 0.9999951
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 24cc1692-51c1-445c-a797-ecff854d8d27
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.815
+          y: 0.115
+          z: -0.225
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.9999998
+          y: 0.9999953
+          z: 0.9999951
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pin10
+    EntityID: 02e01ea8-e378-45a1-a564-d0b6f3d2465b
+    TagComponent:
+      Tag: Pin10
+    TransformComponent:
+      Translation:
+        x: -18.815
+        y: 0.115
+        z: 0.225
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99998915
+        z: 0.99998933
+    RelationshipComponent:
+      Parent: c20b2e8b-d621-431a-b22e-a705efb74123
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/BowlingPin.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingPin.fbx
+      Material: Materials/Pin.mat
+    PhysicsComponent:
+      ParentID: 02e01ea8-e378-45a1-a564-d0b6f3d2465b
+      ShapeType: 1
+      ControlParentTransform: true
+      ObjectLayer: 5
+      MotionType: 2
+      GravityFactor: 0.1
+      IsTrigger: false
+      Constraints: 7
+      TransformComponent:
+        Translation:
+          x: -18.815
+          y: 0.115
+          z: 0.225
+        Rotation:
+          x: 1.5707961
+          y: 0
+          z: -0
+        Scale:
+          x: 0.99999946
+          y: 0.99998915
+          z: 0.99998933
+      ShapeSettings:
+        HalfExtent:
+          X: 0.05
+          Y: 0.05
+          Z: 0.12
+  - Name: Pins
+    EntityID: c20b2e8b-d621-431a-b22e-a705efb74123
+    TagComponent:
+      Tag: Pins
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        - b4800308-fea3-489c-8ecd-6af2e5c1353f
+        - be18acd9-ef79-4674-ad1b-4b9d73597025
+        - fcfe4bf5-0dbd-41f3-8135-ca329b953bc9
+        - 44b28914-afa6-470c-9568-59836e61f18f
+        - 826bfec3-5622-4de4-b153-0afe5bb4409e
+        - 1b9cd0d3-a779-4351-9416-5d005facba5d
+        - 334160c6-d05d-4218-be9b-e464cedddb19
+        - 5e70f7fe-a7aa-49af-9869-1a282468d165
+        - 24cc1692-51c1-445c-a797-ecff854d8d27
+        - 02e01ea8-e378-45a1-a564-d0b6f3d2465b
+  - Name: Game
+    EntityID: 2cf5b093-58a6-4fc8-8430-291f9e7fa0c3
+    TagComponent:
+      Tag: Game
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Game.lua
+          ShouldTriggerStart: true
+  - Name: Environment
+    EntityID: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+    TagComponent:
+      Tag: Environment
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        - 0ef19ab6-26d2-47d1-b2f0-597ae38ab7e6
+        - 76308b32-9187-4a58-b234-8d027167b6ae
+        - 62cf6a7c-a7c8-45d8-a41a-626b867a2411
+        - 9fb73a2f-e5d6-465e-8f64-8542eba92190
+        - ac3ead5c-dc30-42df-b2fc-8f425d3d81dc
+        - 23c9a908-c7a3-481c-b082-991d829c850b
+        - 4b65f41b-c66a-41eb-b062-3ad0cf94613d
+        - c20b2e8b-d621-431a-b22e-a705efb74123
+        - f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+        - c686dd53-3072-4c5f-8a9e-5944d1eaa52b
+  - Name: LaneCap
+    EntityID: 4b65f41b-c66a-41eb-b062-3ad0cf94613d
+    TagComponent:
+      Tag: LaneCap
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9997965
+        z: 0.99979633
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: Floor
+    EntityID: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+    TagComponent:
+      Tag: Floor
+    TransformComponent:
+      Translation:
+        x: -10.05
+        y: -0.06
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 1
+        y: 0.99928105
+        z: 0.99928105
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        - 3473b3bf-c8a4-4263-aff0-c1dbf345a50f
+        - 407a9bdc-0363-4dc2-bf04-ddba56142032
+        - 1e37484e-9cba-480e-ba7f-ee6cb5683699
+        - 58a12636-cafa-44f5-a19c-1357f21e54d9
+        - 14210d7e-fd04-4943-a5cb-3ca222dd3975
+        - 7521eb6d-caf1-425d-9382-8a56c5116c53
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: Wall
+    EntityID: c686dd53-3072-4c5f-8a9e-5944d1eaa52b
+    TagComponent:
+      Tag: Wall
+    TransformComponent:
+      Translation:
+        x: -19.5
+        y: 1.83
+        z: 0.65
+      Rotation:
+        x: 1.5707957
+        y: 0
+        z: -1.5707957
+      Scale:
+        x: 1.9999993
+        y: 1.9999993
+        z: 19.999992
+    RelationshipComponent:
+      Parent: 4128c6fb-1c45-46ed-ba9e-df5b39606060
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/Wall.mat
+  - Name: FloorRight
+    EntityID: 3473b3bf-c8a4-4263-aff0-c1dbf345a50f
+    TagComponent:
+      Tag: FloorRight
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 2.61
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 0.99928105
+        z: 0.99928105
+    RelationshipComponent:
+      Parent: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: FloorLeft
+    EntityID: 407a9bdc-0363-4dc2-bf04-ddba56142032
+    TagComponent:
+      Tag: FloorLeft
+    TransformComponent:
+      Translation:
+        x: 0
+        y: -2.61
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: FloorLeft copy
+    EntityID: 58a12636-cafa-44f5-a19c-1357f21e54d9
+    TagComponent:
+      Tag: FloorLeft copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: -5.22
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: FloorRight copy
+    EntityID: 1e37484e-9cba-480e-ba7f-ee6cb5683699
+    TagComponent:
+      Tag: FloorRight copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 5.22
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 0.99928105
+        z: 0.99928105
+    RelationshipComponent:
+      Parent: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: FloorLeft copy copy
+    EntityID: 14210d7e-fd04-4943-a5cb-3ca222dd3975
+    TagComponent:
+      Tag: FloorLeft copy copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: -9.1
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 2
+        z: 1
+    RelationshipComponent:
+      Parent: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: FloorRight copy copy
+    EntityID: 7521eb6d-caf1-425d-9382-8a56c5116c53
+    TagComponent:
+      Tag: FloorRight copy copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 9.1
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 2
+        z: 1
+    RelationshipComponent:
+      Parent: f2aa2e23-5cf9-4a90-ba31-cb9c94e8576b
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_floor.fbx
+      Material: Materials/Floor.mat
+  - Name: Light
+    EntityID: d48b8e5a-169e-41e7-9835-41cae4caaef9
+    TagComponent:
+      Tag: Light
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        x: 0.8726642
+        y: -1.570795
+        z: 5.1000575e-07
+      Scale:
+        x: 0.99985886
+        y: 0.9999383
+        z: 0.9999859
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    DirectionalLightComponent:
+      Color:
+        R: 1
+        G: 1
+        B: 1
+        A: 1
+  - Name: Lane copy
+    EntityID: 00064aa4-e2b8-4743-9918-193818730de5
+    TagComponent:
+      Tag: Lane copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.99998903
+        z: 0.99998826
+    RelationshipComponent:
+      Parent: 869d29c7-b66b-4c2b-9538-907f76725ffa
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+  - Name: LaneTriggerLeft copy
+    EntityID: 53e67914-3338-4915-bfa4-8b58e510adc7
+    TagComponent:
+      Tag: LaneTriggerLeft copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: ddbba981-79d0-433c-86cd-35e8145500e7
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneTriggerRight copy
+    EntityID: 59a1e605-65b4-465b-80a6-7a773b554825
+    TagComponent:
+      Tag: LaneTriggerRight copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.99999255
+    RelationshipComponent:
+      Parent: ddbba981-79d0-433c-86cd-35e8145500e7
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneCap copy
+    EntityID: ed4a2fd5-201f-4162-8574-8cc684434a76
+    TagComponent:
+      Tag: LaneCap copy
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999786
+        z: 0.9999784
+    RelationshipComponent:
+      Parent: ddbba981-79d0-433c-86cd-35e8145500e7
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: Lane copy
+    EntityID: 3f7fc338-05fb-4258-94a7-a28da4ea4088
+    TagComponent:
+      Tag: Lane copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.570796
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.999989
+        z: 0.9999882
+    RelationshipComponent:
+      Parent: ddbba981-79d0-433c-86cd-35e8145500e7
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+  - Name: LaneTriggerRight copy
+    EntityID: b04ab0c4-cda6-4dcd-8a73-3f37b501ef70
+    TagComponent:
+      Tag: LaneTriggerRight copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99998933
+        z: 0.9999891
+    RelationshipComponent:
+      Parent: 869d29c7-b66b-4c2b-9538-907f76725ffa
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneTriggerLeft copy
+    EntityID: 8fc15cc5-b65a-4695-ae12-e2be28bf3766
+    TagComponent:
+      Tag: LaneTriggerLeft copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: 869d29c7-b66b-4c2b-9538-907f76725ffa
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneCap copy
+    EntityID: df2a575f-8c5f-48a7-801f-2666b5c63a52
+    TagComponent:
+      Tag: LaneCap copy
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707958
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99996924
+        z: 0.99996907
+    RelationshipComponent:
+      Parent: 869d29c7-b66b-4c2b-9538-907f76725ffa
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: LaneLeft
+    EntityID: 869d29c7-b66b-4c2b-9538-907f76725ffa
+    TagComponent:
+      Tag: LaneLeft
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: -2.5
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+      Children:
+        - 00064aa4-e2b8-4743-9918-193818730de5
+        - b04ab0c4-cda6-4dcd-8a73-3f37b501ef70
+        - df2a575f-8c5f-48a7-801f-2666b5c63a52
+        - 8fc15cc5-b65a-4695-ae12-e2be28bf3766
+  - Name: LaneRight
+    EntityID: ddbba981-79d0-433c-86cd-35e8145500e7
+    TagComponent:
+      Tag: LaneRight
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 2.5
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+      Children:
+        - 3f7fc338-05fb-4258-94a7-a28da4ea4088
+        - ed4a2fd5-201f-4162-8574-8cc684434a76
+        - 53e67914-3338-4915-bfa4-8b58e510adc7
+        - 59a1e605-65b4-465b-80a6-7a773b554825
+  - Name: LaneRight copy
+    EntityID: 5414a722-270f-4139-a051-3f2ffd6cc8ad
+    TagComponent:
+      Tag: LaneRight copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 5
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+      Children:
+        - f04e1942-77cf-4f7b-8372-46a0336d2500
+        - 166592c9-b693-4415-b9e2-1d73a1e0d697
+        - a4586f98-d24f-4852-872e-eeec9884ee78
+        - e5e0e9cb-453d-4158-a1f1-e2e71f0072fc
+  - Name: Lane copy copy
+    EntityID: f04e1942-77cf-4f7b-8372-46a0336d2500
+    TagComponent:
+      Tag: Lane copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.99998903
+        z: 0.99998826
+    RelationshipComponent:
+      Parent: 5414a722-270f-4139-a051-3f2ffd6cc8ad
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+  - Name: LaneCap copy copy
+    EntityID: 166592c9-b693-4415-b9e2-1d73a1e0d697
+    TagComponent:
+      Tag: LaneCap copy copy
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99999243
+        z: 0.99999225
+    RelationshipComponent:
+      Parent: 5414a722-270f-4139-a051-3f2ffd6cc8ad
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: LaneTriggerLeft copy copy
+    EntityID: a4586f98-d24f-4852-872e-eeec9884ee78
+    TagComponent:
+      Tag: LaneTriggerLeft copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: 5414a722-270f-4139-a051-3f2ffd6cc8ad
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneTriggerRight copy copy
+    EntityID: e5e0e9cb-453d-4158-a1f1-e2e71f0072fc
+    TagComponent:
+      Tag: LaneTriggerRight copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.99999255
+    RelationshipComponent:
+      Parent: 5414a722-270f-4139-a051-3f2ffd6cc8ad
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneLeft copy
+    EntityID: 683cd2c4-4b33-4d74-8272-cedfb803ac8d
+    TagComponent:
+      Tag: LaneLeft copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: -5
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+      Children:
+        - bbdbae7c-63fc-4837-9727-2399a259c06e
+        - 90ff5be9-57da-4867-ab0a-621860ad417b
+        - 1a4c47f7-9f96-47f5-ada4-4d49c56f9518
+        - 2f1714ef-8bac-44de-a469-bff6072ed166
+  - Name: Lane copy copy
+    EntityID: bbdbae7c-63fc-4837-9727-2399a259c06e
+    TagComponent:
+      Tag: Lane copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.99998903
+        z: 0.99998826
+    RelationshipComponent:
+      Parent: 683cd2c4-4b33-4d74-8272-cedfb803ac8d
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+  - Name: LaneTriggerRight copy copy
+    EntityID: 90ff5be9-57da-4867-ab0a-621860ad417b
+    TagComponent:
+      Tag: LaneTriggerRight copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.99999255
+    RelationshipComponent:
+      Parent: 683cd2c4-4b33-4d74-8272-cedfb803ac8d
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneCap copy copy
+    EntityID: 1a4c47f7-9f96-47f5-ada4-4d49c56f9518
+    TagComponent:
+      Tag: LaneCap copy copy
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99999243
+        z: 0.99999225
+    RelationshipComponent:
+      Parent: 683cd2c4-4b33-4d74-8272-cedfb803ac8d
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: LaneTriggerLeft copy copy
+    EntityID: 2f1714ef-8bac-44de-a469-bff6072ed166
+    TagComponent:
+      Tag: LaneTriggerLeft copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: 683cd2c4-4b33-4d74-8272-cedfb803ac8d
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: Lanes
+    EntityID: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+    TagComponent:
+      Tag: Lanes
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 0
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        - 683cd2c4-4b33-4d74-8272-cedfb803ac8d
+        - 44652aca-ae88-4627-a2e4-ad48f5acdf44
+        - ada22faa-7ddd-49be-960e-d340fa7f7971
+        - 5414a722-270f-4139-a051-3f2ffd6cc8ad
+        - 869d29c7-b66b-4c2b-9538-907f76725ffa
+        - ddbba981-79d0-433c-86cd-35e8145500e7
+  - Name: LaneLeft copy copy
+    EntityID: 44652aca-ae88-4627-a2e4-ad48f5acdf44
+    TagComponent:
+      Tag: LaneLeft copy copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: -7.5
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+      Children:
+        - eaa6b6dd-2225-4f44-9724-cc29e7889503
+        - 9403778b-5620-43a9-81a1-777182ccf654
+        - 29c0495a-7fde-4bfd-a28a-f687ae7c0788
+        - aabfebbc-3fa1-492c-959f-d9e6aa5db586
+  - Name: Lane copy copy copy
+    EntityID: eaa6b6dd-2225-4f44-9724-cc29e7889503
+    TagComponent:
+      Tag: Lane copy copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.99998903
+        z: 0.99998826
+    RelationshipComponent:
+      Parent: 44652aca-ae88-4627-a2e4-ad48f5acdf44
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+  - Name: LaneTriggerRight copy copy copy
+    EntityID: 9403778b-5620-43a9-81a1-777182ccf654
+    TagComponent:
+      Tag: LaneTriggerRight copy copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.99999255
+    RelationshipComponent:
+      Parent: 44652aca-ae88-4627-a2e4-ad48f5acdf44
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneCap copy copy copy
+    EntityID: 29c0495a-7fde-4bfd-a28a-f687ae7c0788
+    TagComponent:
+      Tag: LaneCap copy copy copy
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99999243
+        z: 0.99999225
+    RelationshipComponent:
+      Parent: 44652aca-ae88-4627-a2e4-ad48f5acdf44
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: LaneTriggerLeft copy copy copy
+    EntityID: aabfebbc-3fa1-492c-959f-d9e6aa5db586
+    TagComponent:
+      Tag: LaneTriggerLeft copy copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: 44652aca-ae88-4627-a2e4-ad48f5acdf44
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneRight copy copy
+    EntityID: ada22faa-7ddd-49be-960e-d340fa7f7971
+    TagComponent:
+      Tag: LaneRight copy copy
+    TransformComponent:
+      Translation:
+        x: 0
+        y: 0
+        z: 7.5
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 6cbb69ca-9db6-47bc-b1f5-b47c9cc60ce1
+      Children:
+        - de760ded-2879-402d-b5c3-bb4b6d6869ac
+        - d75363e2-15ab-41ee-91a9-c22cdf2c2b06
+        - df1ce50e-e1d4-4b11-bfa6-c1a51d81f647
+        - 836bc0a6-3ad8-4802-ab41-fc2bbdfc2cc9
+  - Name: Lane copy copy copy
+    EntityID: de760ded-2879-402d-b5c3-bb4b6d6869ac
+    TagComponent:
+      Tag: Lane copy copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.025
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.9999992
+        y: 0.99998903
+        z: 0.99998826
+    RelationshipComponent:
+      Parent: ada22faa-7ddd-49be-960e-d340fa7f7971
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLane.fbx
+      Material: Materials/Lane.mat
+  - Name: LaneCap copy copy copy
+    EntityID: d75363e2-15ab-41ee-91a9-c22cdf2c2b06
+    TagComponent:
+      Tag: LaneCap copy copy copy
+    TransformComponent:
+      Translation:
+        x: -15.655
+        y: 0.24
+        z: 0
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.99999243
+        z: 0.99999225
+    RelationshipComponent:
+      Parent: ada22faa-7ddd-49be-960e-d340fa7f7971
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneCap.fbx
+      Material: Materials/LaneCap.mat
+  - Name: LaneTriggerLeft copy copy copy
+    EntityID: df1ce50e-e1d4-4b11-bfa6-c1a51d81f647
+    TagComponent:
+      Tag: LaneTriggerLeft copy copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: -0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999944
+        z: 0.99999434
+    RelationshipComponent:
+      Parent: ada22faa-7ddd-49be-960e-d340fa7f7971
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: LaneTriggerRight copy copy copy
+    EntityID: 836bc0a6-3ad8-4802-ab41-fc2bbdfc2cc9
+    TagComponent:
+      Tag: LaneTriggerRight copy copy copy
+    TransformComponent:
+      Translation:
+        x: -9.58
+        y: -0.17
+        z: 0.65
+      Rotation:
+        x: 1.5707961
+        y: 0
+        z: -0
+      Scale:
+        x: 0.99999946
+        y: 0.9999928
+        z: 0.99999255
+    RelationshipComponent:
+      Parent: ada22faa-7ddd-49be-960e-d340fa7f7971
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/LaneTrigger.mat
+  - Name: PointLightPins
+    EntityID: a287fcf1-9b80-4822-b11e-18301978fa69
+    TagComponent:
+      Tag: PointLightPins
+    TransformComponent:
+      Translation:
+        x: -18.534683
+        y: 0.5032306
+        z: 0.018520594
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 0.9999884
+        z: 0.9999884
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    PointLightComponent:
+      Color:
+        R: 1
+        G: 0.90588236
+        B: 0.6666667
+        A: 1
+      FalloffStart: 0.1
+      FalloffEnd: 1
+  - Name: PointLight
+    EntityID: 496b8580-6fc2-4d68-a0fc-40abbff4c604
+    TagComponent:
+      Tag: PointLight
+    TransformComponent:
+      Translation:
+        x: -0.5512532
+        y: 0.70220625
+        z: 0.075
+      Rotation:
+        x: -0
+        y: 0
+        z: 0
+      Scale:
+        x: 1
+        y: 1
+        z: 1
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    PointLightComponent:
+      Color:
+        R: 1
+        G: 0.9411765
+        B: 0.79607844
+        A: 1
+      FalloffStart: 0.01
+      FalloffEnd: 1.2
+  - Name: Wall copy
+    EntityID: a619c1ab-fdf7-4728-a672-999ad7aaa602
+    TagComponent:
+      Tag: Wall copy
+    TransformComponent:
+      Translation:
+        x: -18.69732
+        y: 0.26534393
+        z: -1.2731717
+      Rotation:
+        x: 1.5707957
+        y: 0
+        z: 1.5707973
+      Scale:
+        x: 0.05
+        y: 2
+        z: 5
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/Wall.mat
+  - Name: Wall copy copy
+    EntityID: 94e5ed55-7411-433f-9007-6656b2864add
+    TagComponent:
+      Tag: Wall copy copy
+    TransformComponent:
+      Translation:
+        x: -18.69732
+        y: 0.26534393
+        z: 1.2628449
+      Rotation:
+        x: 1.5707957
+        y: 0
+        z: 1.5707973
+      Scale:
+        x: 0.05
+        y: 2
+        z: 5
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_bowlingLaneTrigger.fbx
+      Material: Materials/Wall.mat
+  - Name: Strike
+    EntityID: 135df73d-caf5-45b9-9636-b27ad533dc5b
+    TagComponent:
+      Tag: Strike
+    TransformComponent:
+      Translation:
+        x: -1.903
+        y: 1
+        z: -5
+      Rotation:
+        x: -0
+        y: -1.570796
+        z: 0
+      Scale:
+        x: 0.49999985
+        y: 0.5
+        z: 0.49999985
+    RelationshipComponent:
+      Parent: 00000000-0000-0000-0000-000000000000
+      Children:
+        []
+    ScriptingComponent:
+      Scripts:
+        - Path: scripts/Strike.lua
+          ShouldTriggerStart: true
+    MeshComponent:
+      Enabled: true
+      IsWalkable: false
+      Path: Models/bf_strike.fbx
+      Material: Materials/Strike.mat

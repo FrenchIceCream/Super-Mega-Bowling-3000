@@ -1,0 +1,12 @@
+ID: bf95ec49-e32b-47df-8b0b-42d73f8bdd64
+Path: Materials/Ball.mat
+ShaderPath: ""
+AlbedoPath: Textures/bf_ball.png
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""

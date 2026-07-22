@@ -1,0 +1,12 @@
+ID: e1e1042b-0367-4ced-9e56-aa392ea957e6
+Path: Materials/Lane.mat
+ShaderPath: ""
+AlbedoPath: Textures/bf_lane.png
+AlbedoColor: "#ffffffff"
+NormalPath: ""
+NormalScale: 1
+MetallicPath: ""
+MetallicScale: 1
+RoughnessPath: ""
+RoughnessScale: 1
+AOPath: ""
